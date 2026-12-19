@@ -6,74 +6,21 @@ permalink: "/privacy-policy-frame-it/"
 author: "Andy"
 categories: []
 tags: []
-excerpt: "Privacy Policy FRAME -IT is committed to protecting the privacy of its users (\"you\" or \"your\"). This Privacy Policy describes how we collect, use, and disclose information when you use our iOS mobile…"
+excerpt: "What Frame-IT does with websites, photos and settings. The developer collects no information from the app."
 layout: page.njk
 ---
 
-<!-- wp:paragraph -->
-<p>Privacy Policy</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>FRAME -IT is committed to protecting the privacy of its users ("you" or "your"). This Privacy Policy describes how we collect, use, and disclose information when you use our iOS mobile application (the "App").</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>Information We Do Not Collect</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>We do not collect any personal information from you when you use our App.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>Information We Collect Automatically</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>We may collect certain information automatically when you use the App, such as your device type, operating system version, and other technical information. This information is used to help us understand how our App is being used and to improve its functionality.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>Use of Your Information</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>As we do not collect any personal information, we do not use or share any information for any purpose.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>Disclosure of Your Information</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>As we do not collect any personal information, we do not share any information with any third parties.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>Children's Privacy</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>Our App is not directed to individuals under the age of 13, and we do not knowingly collect any personal information from children under 13 years of age. If you become aware that a child has provided us with personal information, please contact us immediately at , and we will delete such information.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>Changes to Our Privacy Policy</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>We reserve the right to modify this Privacy Policy at any time. If we make material changes to this Privacy Policy, we will notify you by email or by means of a notice on the App prior to the effective date of the changes. Your continued use of the App after the effective date of any changes to this Privacy Policy will constitute your acceptance of such changes.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>Contact Us</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>If you have any questions about this Privacy Policy or our practices with respect to your information, please contact us at andyhudsonsmith @ googlemail.com</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p></p>
-<!-- /wp:paragraph -->
+<p>Frame-IT for iPad and iPhone, version 3. Last updated 19 December 2026.</p>
+<p>Frame-IT has no accounts, no adverts and no analytics. The developer does not collect any information from the app, and there is no Frame-IT server.</p>
+<h2>Websites you add</h2>
+<p>Frame-IT loads the websites you add directly, as a browser does. Those sites can see your internet address, may set cookies and handle your information under their own policies. The app cannot see or change what they collect.</p>
+<h2>Photos you add</h2>
+<p>You choose photos with Apple’s photo picker, so Frame-IT only receives the ones you pick. It saves a copy inside the app on your device and does not send it anywhere.</p>
+<h2>Your local network</h2>
+<p>If you add a page from a device at home, such as a dashboard, iOS may ask whether Frame-IT can use your local network. The app uses this only to show that page.</p>
+<h2>What is saved</h2>
+<p>Your list of websites, your photos and your settings are saved on your device, and may be included in your own device backups. Deleting the app removes them from the device.</p>
+<h2>Children</h2>
+<p>Frame-IT does not knowingly collect information about anyone, including children.</p>
+<h2>Changes and contact</h2>
+<p>If this policy changes, the new version will appear here with a new date. For questions, write to andyhudsonsmith @ googlemail.com.</p>

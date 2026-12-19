@@ -5,6 +5,7 @@ module.exports = function (cfg) {
   cfg.addPlugin(rss);
 
   cfg.addPassthroughCopy({ "../assets": "assets" });
+  cfg.addPassthroughCopy({ "../frame-it": "frame-it" });
   cfg.addPassthroughCopy({ "src/css": "css" });
   cfg.addPassthroughCopy({ "src/icons": "." });
   cfg.addPassthroughCopy({ "src/admin": "admin" });
