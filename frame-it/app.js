@@ -15,19 +15,6 @@ const cover = (i, x, y, w, h, top) => {
   const k = Math.max(w / i.naturalWidth, h / i.naturalHeight), sw = w / k, sh = h / k;
   g.drawImage(i, top ? 0 : (i.naturalWidth - sw) / 2, top ? 0 : (i.naturalHeight - sh) / 2, sw, sh, x, y, w, h);
 };
-function clock(x, y, w, h) {
-  const now = new Date(), r = Math.min(w, h) * .44, cx = x + w / 2, cy = y + h / 2;
-  g.fillStyle = '#f6f1e6'; g.fillRect(x, y, w, h);
-  const at = (t, d) => [cx + Math.sin(t * 2 * Math.PI) * r * d, cy - Math.cos(t * 2 * Math.PI) * r * d];
-  const line = (t, a, b, lw, c, cap = 'butt') => { g.strokeStyle = c; g.lineWidth = r * lw; g.lineCap = cap; g.beginPath(); g.moveTo(...at(t, a)); g.lineTo(...at(t, b)); g.stroke(); };
-  g.strokeStyle = '#212126'; g.lineWidth = r * .012; g.beginPath(); g.arc(cx, cy, r, 0, 7); g.stroke();
-  for (let i = 0; i < 60; i++) line(i / 60, i % 5 ? .94 : .9, .97, i % 5 ? .006 : .018, '#212126');
-  g.fillStyle = '#212126'; g.font = `500 ${r * .15}px Georgia, serif`; g.textAlign = 'center'; g.textBaseline = 'middle';
-  ['XII', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI'].forEach((n, i) => g.fillText(n, ...at(i / 12, .76)));
-  const S = now.getSeconds(), M = now.getMinutes() + S / 60, H = now.getHours() % 12 + M / 60;
-  line(H / 12, -.1, .5, .046, '#212126', 'round'); line(M / 60, -.12, .8, .03, '#212126', 'round'); line(S / 60, -.18, .86, .01, '#b23321', 'round');
-  g.fillStyle = '#b23321'; g.beginPath(); g.arc(cx, cy, r * .035, 0, 7); g.fill();
-}
 let job = 0;
 async function draw() {
   const mine = ++job, img = await art(s.frame); if (mine !== job) return;
@@ -39,8 +26,7 @@ async function draw() {
   g.fillStyle = MATS[s.matC][1]; g.fillRect(0, 0, W, H);
   if (m) { g.fillStyle = '#fff'; g.fillRect(e - 2 * d, e - 2 * d, W - 2 * e + 4 * d, H - 2 * e + 4 * d); }
   const pw = W - 2 * e, ph = H - 2 * e;
-  if (s.show === 'Clock') clock(e, e, pw, ph);
-  else { const web = s.show === 'Website', i = pics[web ? (s.shape === 'Phone' ? 'WebPhone' : 'Website') : 'Photo']; if (i) {
+  { const web = s.show === 'Website', i = pics[web ? (s.shape === 'Phone' ? 'WebPhone' : 'Website') : 'Photo']; if (i) {
     if (web && s.shape === 'Phone') g.drawImage(i, 100, 115, 400, Math.min(400 * ph / pw, 1075), e, e, pw, ph); else cover(i, e, e, pw, ph, web); } }
   const depth = Math.max(6 * d, r * .22);
   let q = g.createLinearGradient(0, r, 0, r + depth); q.addColorStop(0, 'rgba(0,0,0,.42)'); q.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = q; g.fillRect(r, r, W - 2 * r, depth);
@@ -60,7 +46,7 @@ function dots(sel, list, key, after) {
   press(box, s[key]);
 }
 const paint = () => { const t = $('#try'); t.style.setProperty('--show-wall', WALLS[s.wallC][1]); t.classList.toggle('dark', s.wallC > 1); };
-group('#show', ['Website', 'Photo', 'Clock'], 'show'); group('#shape', Object.keys(SHAPES), 'shape');
+group('#show', ['Website', 'Photo'], 'show'); group('#shape', Object.keys(SHAPES), 'shape');
 dots('#mats', MATS, 'matC'); dots('#walls', WALLS, 'wallC', paint);
 const slide = (id, key, f) => { const i = $(id), o = i.previousElementSibling.querySelector('output'); const go = () => { s[key] = +i.value; o.textContent = f(+i.value); draw(); }; i.oninput = go; go(); };
 slide('#size', 'size', v => Math.round(v * 100) + '%'); slide('#mat', 'mat', v => v ? v : 'None'); slide('#wall', 'wall', v => v ? v : 'Edge to edge');
@@ -70,5 +56,3 @@ press(rack, FRAMES.findIndex(f => f.id === s.frame));
 $('#own').onchange = async e => { const f = e.target.files[0]; if (!f) return; const url = URL.createObjectURL(f); await load('Photo', url); URL.revokeObjectURL(url); s.show = 'Photo'; press($('#show'), 1); draw(); };
 Promise.all([load('Website', 'media/website.jpg'), load('Photo', 'media/photo.jpg'), load('WebPhone', 'media/iphone-website.jpg')]).then(draw);
 new ResizeObserver(draw).observe($('.easel'));
-let seen = false; new IntersectionObserver(e => { seen = e[0].isIntersecting; }).observe(stage);
-setInterval(() => { if (seen && s.show === 'Clock') draw(); }, 1000);
