@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MQTT Frame: your sensors in a picture frame</title>
+<meta name="description" content="MQTT Frame turns an iPad or iPhone into a framed display for your own sensor readings, with a sparkline for each. Works with Home Assistant, weather stations and any MQTT broker.">
+<meta name="theme-color" content="#0c2c4d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MQTT Frame: your sensors in a picture frame">
+<meta property="og:description" content="Live MQTT readings and sparklines in one of 22 frames, on iPad and iPhone.">
+<meta property="og:url" content="https://digitalurban.org/mqtt-frame/">
+<meta property="og:image" content="https://digitalurban.org/mqtt-frame/media/poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/app-icon.png"><link rel="apple-touch-icon" href="media/app-icon.png">
+<link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#top"><img src="media/app-icon.png" alt="" width="34" height="34">MQTT Frame</a>
+  <a href="#try">Try a frame</a><a class="opt" href="#find">Setting it up</a><a class="opt" href="#running">Features</a><a href="#help">Help</a>
+</div></nav>
+
+<header id="top"><div class="wrap">
+  <div class="intro">
+    <h1>Your sensors, in a picture frame</h1>
+    <div>
+      <p class="lead">MQTT Frame turns an iPad or iPhone into a picture of your own data: the numbers from your weather station, your house or your lab, each with a line showing where it has been.</p>
+      <!-- When 2.0 is live, replace the note below with: <a class="store" href="https://apps.apple.com/app/id6743003699">Get it free on the App Store</a> -->
+      <p class="soon">Version 2 is coming soon, as a free update on the <a href="https://apps.apple.com/app/id6743003699">App Store</a>.</p>
+    </div>
+  </div>
+  <div class="framed" data-frame="walnut" data-scale=".72"><div class="inner">
+    <video controls muted loop playsinline preload="metadata" poster="media/poster.jpg" aria-label="MQTT Frame film: live readings and sparklines in different frames, finding a topic, and setting the size on an iPhone">
+      <source src="media/mqtt-frame-showcase.mp4" type="video/mp4">
+    </video>
+  </div></div>
+  <p class="caption">MQTT Frame in 52 seconds. Turn the sound on for “We Make Our Way” by digitalurban, or <a href="media/mqtt-frame-showcase.mp4" download>download the film</a>.</p>
+</div></header>
+
+<section id="try"><div class="wrap">
+  <h2>Try a frame</h2>
+  <p class="lead">These are the app’s own frames, with sample readings. Add more and they rearrange to fit the one screen, just as they do in the app.</p>
+  <div class="bench">
+    <div class="easel"><div id="stage"><canvas role="img" aria-label="Preview"></canvas></div></div>
+    <form class="panel" onsubmit="return false">
+      <fieldset><legend>Screen</legend><div class="seg" id="shape"></div></fieldset>
+      <label for="count">Readings <output></output></label><input type="range" id="count" min="1" max="10" step="1" value="6">
+      <fieldset><legend>Paper</legend><div class="dots" id="papers"></div></fieldset>
+      <label for="size">Frame <output></output></label><input type="range" id="size" min=".4" max="1.6" step=".05" value="1">
+      <label for="mat">Mat <output></output></label><input type="range" id="mat" min="0" max="16" step="1" value="4">
+      <fieldset><legend>Mat colour</legend><div class="dots" id="mats"></div></fieldset>
+      <label for="wall">Wall <output></output></label><input type="range" id="wall" min="0" max="14" step="1" value="0">
+      <fieldset style="margin:0"><legend>Wall colour</legend><div class="dots" id="walls"></div></fieldset>
+    </form>
+  </div>
+  <div class="rack" id="rack" role="group" aria-label="Choose a frame"></div>
+</div></section>
+
+<section id="find"><div class="wrap">
+  <h2>From broker to wall</h2>
+  <p class="lead">Give the app the address of your MQTT broker. It listens, and shows you what is there.</p>
+  <div class="steps">
+    <figure><img src="media/find.jpg" alt="The Find topics screen, listing topics with their latest values and a search box" loading="lazy" width="620" height="1348">
+      <figcaption><h3>Find a topic</h3><p>Search everything your broker is sending, with the latest value beside each one. No long topic names to type.</p></figcaption></figure>
+    <figure><img src="media/values.jpg" alt="A weather station message split into named values, each with an add button" loading="lazy" width="620" height="1348">
+      <figcaption><h3>Pick the values</h3><p>A message with dozens of values in it opens as a list. Tap plus to put one in the frame.</p></figcaption></figure>
+    <figure><img src="media/size.jpg" alt="Frame, mat, wall and readings sliders over a framed set of readings" loading="lazy" width="620" height="1348">
+      <figcaption><h3>Hang it</h3><p>Swipe to change the frame, then drag the sliders and see the size change as you go.</p></figcaption></figure>
+  </div>
+</div></section>
+
+<section id="running"><div class="wrap split">
+  <h2>Made to be left running</h2>
+  <dl>
+    <div><dt>A line for every number</dt><dd>Sparklines cover the last 24 hours that the app has been open, and pick up again when you reopen it.</dd></div>
+    <div><dt>Arrange it by hand</dt><dd>Hold a reading to pick it up, and drag it where you want it. The others move aside.</dd></div>
+    <div><dt>Red when it matters</dt><dd>Set a limit above or below, and the number and its line turn red when it is crossed.</dd></div>
+    <div><dt>Works with what you have</dt><dd>Home Assistant, Mosquitto, weather stations and anything else that speaks MQTT, over TCP, TLS or WebSockets.</dd></div>
+    <div><dt>Only listens</dt><dd>It never sends anything to your broker’s topics, so it can’t switch or change a thing.</dd></div>
+    <div><dt>Kinder at night</dt><dd>Keep the screen on, and dim it between the hours you choose.</dd></div>
+    <div><dt>Private</dt><dd>It connects to your broker and nowhere else. No accounts, no adverts and no tracking. <a href="privacy.html">Read the privacy policy</a>.</dd></div>
+  </dl>
+</div></section>
+
+<section id="help"><div class="wrap">
+  <h2>Help</h2>
+  <details><summary>What is MQTT?</summary><p>A simple way for sensors and devices to share their readings. They send them to a broker, and anything that is interested can listen. Home Assistant and many weather stations can use one.</p></details>
+  <details><summary>I don’t have a broker yet. What will I see?</summary><p>Sample readings, so you can try the frames first. The app does not come with a broker.</p></details>
+  <details><summary>How do I use it with Home Assistant?</summary><p>If you run the Mosquitto add-on, the broker’s address is usually the same as Home Assistant’s, on port 1883. Use a login that your broker accepts.</p></details>
+  <details><summary>Where are the controls?</summary><p>Tap the picture, and they appear at the bottom of the screen. They fade after a few seconds.</p></details>
+  <details><summary>How many readings can I have?</summary><p>As many as you can read. They always share the one screen, so each gets smaller as you add more.</p></details>
+  <details><summary>I used version 1</summary><p>Your broker, topics and login are carried over, and you start with the nearest match to your old frame.</p></details>
+  <p style="margin-top:28px" class="soft">Still stuck? <a href="support.html">Get in touch</a>.</p>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 Andrew Hudson-Smith, Digital Urban</span><a href="https://digitalurban.org/frame-it/">Frame-IT</a><a href="https://digitalurban.org/">digitalurban.org</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></div></footer>
+</body>
+</html>

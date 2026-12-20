@@ -6,6 +6,7 @@ module.exports = function (cfg) {
 
   cfg.addPassthroughCopy({ "../assets": "assets" });
   cfg.addPassthroughCopy({ "../frame-it": "frame-it" });
+  cfg.addPassthroughCopy({ "../mqtt-frame": "mqtt-frame" });
   cfg.addPassthroughCopy({ "src/css": "css" });
   cfg.addPassthroughCopy({ "src/icons": "." });
   cfg.addPassthroughCopy({ "src/admin": "admin" });
