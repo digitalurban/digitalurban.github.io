@@ -1,0 +1,33 @@
+---
+title: Apps
+permalink: /apps/
+excerpt: "Free apps for iPhone, iPad and Mac from Digital Urban: clocks told by fish and by townspeople, live data in a picture frame, and a 3D weather sky."
+hero: /assets/apps/city-clock-3d.jpg
+---
+<div class="wrap">
+  <div class="page-head">
+    <h1>Apps</h1>
+    <p>Things to leave running on a desk or a wall: clocks, pictures, live data and the weather. All of them are free, with no adverts.</p>
+  </div>
+
+  <div class="apps">
+    {% for a in apps %}
+    <article class="app">
+      <a class="app__media" href="{{ a.links[0].url }}"><img src="{{ a.img }}" alt="{{ a.alt }}" width="1200" height="900"{% if loop.index < 3 %} loading="eager"{% endif %} /></a>
+      <div class="app__body">
+        <div class="app__title">
+          <img src="{{ a.icon }}" alt="" width="64" height="64" />
+          <h2>{{ a.name }}</h2>
+        </div>
+        <p class="app__line">{{ a.line }}</p>
+        <p>{{ a.blurb }}</p>
+        <p class="app__where">{{ a.status }}, for {{ a.devices }}.{% if a.note %} {{ a.note }}{% endif %}</p>
+        <div class="app__links">
+          {% if a.store %}<a class="btn btn--fill app__store" href="{{ a.store }}" aria-label="{{ a.name }} on the App Store">Get it on the App Store</a>{% endif %}
+          {% for l in a.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</div>

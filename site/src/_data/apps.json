@@ -1,0 +1,104 @@
+[
+  {
+    "name": "Aqua Clock",
+    "img": "/assets/apps/aqua-clock.jpg",
+    "alt": "A planted aquarium where a shoal of small fish has formed the digits of the time",
+    "icon": "/assets/apps/aqua-clock-icon.png",
+    "line": "A fish tank that tells the time.",
+    "blurb": "Every minute the shoal gathers to spell out the time, then drifts back into the tank. Choose a planted freshwater tank or a coral reef, turn it round to any angle, or follow one fish.",
+    "status": "On the App Store",
+    "devices": "iPhone, iPad and Mac",
+    "store": "https://apps.apple.com/gb/app/aqua-clock/id6760460959",
+    "links": [
+      {
+        "label": "App page",
+        "url": "/Aqua_Clock_Web/"
+      },
+      {
+        "label": "Try it in your browser",
+        "url": "/Aqua_Clock_Web/tank.html"
+      },
+      {
+        "label": "How it was made",
+        "url": "/blog/2026/03/20/aqua-clock-vibe-coding-boids-fish-tell-time/"
+      }
+    ]
+  },
+  {
+    "name": "City Clock 3D",
+    "img": "/assets/apps/city-clock-3d.jpg",
+    "alt": "A miniature town seen from above, with people standing in the square to form the digits of the time",
+    "icon": "/assets/apps/city-clock-3d-icon.png",
+    "line": "A small town where the people tell the time.",
+    "blurb": "Around 140 residents go about their day between the cafés, stalls and fountains. On the minute they walk into the market square and form the time, whatever the weather.",
+    "status": "On the App Store",
+    "devices": "iPhone, iPad and Mac",
+    "store": "https://apps.apple.com/gb/app/id6846771477",
+    "links": [
+      {
+        "label": "Try it in your browser",
+        "url": "/city-clock-3d/"
+      },
+      {
+        "label": "Read the post",
+        "url": "/blog/2026/12/16/city-clock-3d-a-living-town-where-the-people-tell-the-time/"
+      }
+    ]
+  },
+  {
+    "name": "MQTT Frame",
+    "img": "/assets/apps/mqtt-frame.jpg",
+    "alt": "Six live sensor readings with sparklines inside a gold picture frame",
+    "icon": "/assets/apps/mqtt-frame-icon.png",
+    "line": "Your sensors, in a picture frame.",
+    "blurb": "Connect it to your own MQTT broker, search for the topics you want, and it shows each one as a number with a line for where it has been. Made for an iPad on the wall.",
+    "status": "On the App Store",
+    "devices": "iPhone and iPad",
+    "note": "The picture shows version 2, which is coming soon as a free update.",
+    "store": "https://apps.apple.com/app/id6743003699",
+    "links": [
+      {
+        "label": "App page and film",
+        "url": "/mqtt-frame/"
+      }
+    ]
+  },
+  {
+    "name": "Frame-IT",
+    "img": "/assets/apps/frame-it.jpg",
+    "alt": "The Digital Urban website inside an ornate gold picture frame",
+    "icon": "/assets/apps/frame-it-icon.png",
+    "line": "Put any website or photo in a frame.",
+    "blurb": "Turn a spare iPad into a picture on the wall: a dashboard, a webcam, a favourite page or your own photos, in a choice of frames and mats.",
+    "status": "Coming soon to the App Store",
+    "devices": "iPhone and iPad",
+    "store": "",
+    "links": [
+      {
+        "label": "App page and film",
+        "url": "/frame-it/"
+      }
+    ]
+  },
+  {
+    "name": "CloudSky",
+    "img": "/assets/apps/cloudsky.jpg",
+    "alt": "Two iPhones showing the weather over a sky of 3D clouds",
+    "icon": "/assets/apps/cloudsky-icon.png",
+    "line": "The sky outside, drawn live.",
+    "blurb": "A weather app where the clouds, rain and light are drawn in 3D from the latest forecast. It has Met Office rain radar for the UK, and can show readings from your own weather station.",
+    "status": "Coming soon to the App Store",
+    "devices": "iPhone",
+    "store": "",
+    "links": [
+      {
+        "label": "App page and film",
+        "url": "/cloud-sky/"
+      },
+      {
+        "label": "Try it in your browser",
+        "url": "/cloud-sky/live/"
+      }
+    ]
+  }
+]

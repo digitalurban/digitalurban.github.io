@@ -735,3 +735,32 @@ a.figure:hover .figure__n { color: #c8481f; }
 @media (max-width: 700px) {
   .booklet__item { grid-template-columns: 1fr; gap: 20px; }
 }
+
+/* ---------------------------------------------------------------- apps */
+
+.apps { padding-bottom: 40px; }
+.app {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 56px;
+  align-items: center;
+  padding: 56px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.app:last-child { border-bottom: 0; }
+.app__media { display: block; }
+.app__media img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.app__body { display: flex; flex-direction: column; gap: 16px; align-items: flex-start; }
+.app__title { display: flex; align-items: center; gap: 16px; }
+.app__title img { width: 64px; height: 64px; border-radius: 22.5%; flex: none; }
+.app h2 { margin: 0; font-size: clamp(28px, 3vw, 40px); line-height: 1.04; letter-spacing: -0.03em; font-weight: 700; }
+.app p { margin: 0; font-size: 17px; line-height: 1.5; color: #4a443f; max-width: 46ch; }
+.app .app__line { font-size: 21px; line-height: 1.3; color: var(--ink); }
+.app .app__where { font-size: 15px; color: var(--muted); }
+.app__links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; padding-top: 6px; }
+.app__links a:not(.btn) { font-size: 16px; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.app__store:hover { background: var(--ink); color: var(--bg); }
+
+@media (max-width: 760px) {
+  .app { grid-template-columns: 1fr; gap: 24px; padding: 36px 0; }
+}
