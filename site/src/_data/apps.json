@@ -36,6 +36,10 @@
     "store": "https://apps.apple.com/gb/app/id6846771477",
     "links": [
       {
+        "label": "App page",
+        "url": "/city-clock-3d/app/"
+      },
+      {
         "label": "Try it in your browser",
         "url": "/city-clock-3d/"
       },
