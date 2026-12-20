@@ -7,7 +7,7 @@ const $ = s => document.querySelector(s);
 const MATS = [['Ivory', '#f1ece0'], ['White', '#f6f6f3'], ['Sage', '#99a896'], ['Sea', '#8fadb5'], ['Ochre', '#cc9942'], ['Claret', '#571721'], ['Slate', '#29333b']];
 const WALLS = [['Plaster', '#e9e4dc'], ['Clay', '#ba8f7a'], ['Olive', '#5c614a'], ['Teal', '#214a4f'], ['Slate', '#29333b']];
 const SHAPES = { iPad: [1376, 1032], Upright: [1032, 1376], iPhone: [402, 874] };      // points
-const s = { frame: 'museum_gold', size: 1, mat: 4, wall: 0, matC: 0, wallC: 0, paper: 0, shape: 'iPad', n: 6 };
+const s = { frame: 'baroque', size: 1, mat: 4, wall: 0, matC: 0, wallC: 0, paper: 0, shape: 'iPad', n: 6 };
 if (matchMedia('(max-width:900px)').matches) s.shape = 'iPhone';
 
 const stage = $('#stage'), cv = $('#stage canvas'), g = cv.getContext('2d');
