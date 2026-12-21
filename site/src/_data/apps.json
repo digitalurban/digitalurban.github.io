@@ -91,9 +91,9 @@
     "icon": "/assets/apps/cloudsky-icon.png",
     "line": "The sky outside, drawn live.",
     "blurb": "A weather app where the clouds, rain and light are drawn in 3D from the latest forecast. It has Met Office rain radar for the UK, and can show readings from your own weather station.",
-    "status": "Coming soon to the App Store",
+    "status": "On the App Store",
     "devices": "iPhone",
-    "store": "",
+    "store": "https://apps.apple.com/gb/app/id6849507234",
     "links": [
       {
         "label": "App page and film",
