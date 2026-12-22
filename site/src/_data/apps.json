@@ -102,6 +102,10 @@
       {
         "label": "Try it in your browser",
         "url": "/cloud-sky/live/"
+      },
+      {
+        "label": "Read the post",
+        "url": "/blog/2026/12/22/cloudsky-the-sky-outside-drawn-live-in-3d/"
       }
     ]
   }
