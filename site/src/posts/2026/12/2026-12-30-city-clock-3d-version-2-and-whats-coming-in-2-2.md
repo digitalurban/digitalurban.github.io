@@ -12,14 +12,30 @@ hero: "/assets/uploads/2026/12/city-clock-v2-hero.jpg"
 
 <p><strong>City Clock 3D</strong> is a town where the people tell the time. Every minute, 140 residents walk out into the square and stand in the shape of the hour, then go back to their day. <strong>Version 2</strong> is now live on the <a href="https://apps.apple.com/gb/app/id6846771477" target="_blank" rel="noopener">App Store for iPhone and iPad</a>, free, with the Mac version to follow. It gives the town a coast, a countryside, and the real weather, tide and stars from wherever you are.</p>
 
-<p>This post is a tour in pictures and an account of the methods. It asks a simple question of each thing that moves: is it simulated, is it calculated, or is it observed? The answer differs for the crowd, the starlings, the chimney smoke and the tide, and we think the differences matter for how we talk about digital cities. A first look at 2.2, now in testing, follows.</p>
-
 <figure class="wp-block-image size-large" style="margin:28px 0;"><a href="/assets/uploads/2026/12/city-clock-v2-hero.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-hero.jpg" alt="Market Square in City Clock 3D with the residents spelling out 10:10, and the bay and lighthouse beyond the rooftops" loading="lazy" style="width:100%;max-height:none;" /></a>
 <figcaption>City Clock 3D, Version 2. Ten past ten in Market Square, with the bay beyond the rooftops.</figcaption></figure>
+
+<figure class="wp-block-image size-large" style="margin:28px 0;"><a href="/assets/uploads/2026/12/city-clock-v2-front-starlings.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-front-starlings.jpg" alt="A flock of starlings over the sea at sunset, above a pier with a carousel" loading="lazy" style="width:100%;max-height:none;" /></a>
+<figcaption>Starlings over the pier on a November afternoon.</figcaption></figure>
+
+<figure class="wp-block-image size-large" style="margin:28px 0;"><a href="/assets/uploads/2026/12/city-clock-v2-front-viaduct.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-front-viaduct.jpg" alt="A blue steam train crossing a red brick viaduct above a wooded valley and a stream" loading="lazy" style="width:100%;max-height:none;" /></a>
+<figcaption>The Withy Vale viaduct, coming in 2.2.</figcaption></figure>
+
+<figure style="margin:28px 0;">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+    <a href="/assets/uploads/2026/12/city-clock-v2-front-rain.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-front-rain.jpg" alt="Market Square on a wet night, with the crowd holding lanterns to spell the time and lit fountains between them" loading="lazy" style="width:100%;max-height:none;display:block;" /></a>
+    <a href="/assets/uploads/2026/12/city-clock-v2-front-snow.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-front-snow.jpg" alt="Snow in Market Square, with people in hats and coats, a kiosk and a pub with its lights on" loading="lazy" style="width:100%;max-height:none;display:block;" /></a>
+    <a href="/assets/uploads/2026/12/city-clock-v2-front-pier.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-front-pier.jpg" alt="The pier at dusk with its lamps reflected in the sea and a row of coloured beach huts" loading="lazy" style="width:100%;max-height:none;display:block;" /></a>
+    <a href="/assets/uploads/2026/12/city-clock-v2-front-port.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-front-port.jpg" alt="A cargo ship being swung by a tug in the port at sunset, beside a crane on the quay" loading="lazy" style="width:100%;max-height:none;display:block;" /></a>
+  </div>
+  <figcaption>Rain, with the hour spelled out in lanterns. Snow in the square. The pier at dusk. A freighter being swung on to the quay at Eastgate, coming in 2.2.</figcaption>
+</figure>
 
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.5em 0;">
   <iframe src="https://www.youtube.com/embed/GU29hBJqxLc?rel=0" title="City Clock 3D 2.0: A Living City Driven by Real World Data" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
+
+<p>This post is a tour in pictures and an account of the methods. It asks a simple question of each thing that moves: is it simulated, is it calculated, or is it observed? The answer differs for the crowd, the starlings, the chimney smoke and the tide, and we think the differences matter for how we talk about digital cities. A first look at 2.2, now in testing, follows.</p>
 
 <h2>The Same Corner, Three Times</h2>
 
@@ -48,7 +64,7 @@ hero: "/assets/uploads/2026/12/city-clock-v2-hero.jpg"
 <thead><tr style="border-bottom:1px solid #14110f;"><th style="padding:10px 16px 10px 0;">Kind of model</th><th style="padding:10px 16px 10px 0;">What it needs</th><th style="padding:10px 0;">What it drives</th></tr></thead>
 <tbody>
 <tr style="border-bottom:1px solid #e2ded8;vertical-align:top;"><td style="padding:10px 16px 10px 0;"><strong>Agents</strong></td><td style="padding:10px 16px 10px 0;">Memory of the last moment, and awareness of neighbours</td><td style="padding:10px 0;">The crowd, traffic, trains, gulls, the ferry and the fishing boats</td></tr>
-<tr style="border-bottom:1px solid #e2ded8;vertical-align:top;"><td style="padding:10px 16px 10px 0;"><strong>Closed-form functions</strong></td><td style="padding:10px 16px 10px 0;">Only the time, and a fixed seed for each particle</td><td style="padding:10px 0;">The murmuration, stack smoke, the sea surface, and the sun, moon and stars</td></tr>
+<tr style="border-bottom:1px solid #e2ded8;vertical-align:top;"><td style="padding:10px 16px 10px 0;"><strong>Closed-form functions</strong></td><td style="padding:10px 16px 10px 0;">Only the time, and a fixed seed for each particle</td><td style="padding:10px 0;">The murmuration, stack smoke, the sea surface, the cargo ships, and the sun, moon and stars</td></tr>
 <tr style="border-bottom:1px solid #e2ded8;vertical-align:top;"><td style="padding:10px 16px 10px 0;"><strong>Observation and forecast</strong></td><td style="padding:10px 16px 10px 0;">A live feed for a real place</td><td style="padding:10px 0;">Weather, wind, tide, waves and the aurora</td></tr>
 </tbody>
 </table>
@@ -268,6 +284,8 @@ hero: "/assets/uploads/2026/12/city-clock-v2-hero.jpg"
 <figure class="wp-block-image size-large" style="margin:28px 0;"><a href="/assets/uploads/2026/12/city-clock-v2-port.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-port.jpg" alt="A cargo ship alongside a quay with a crane, warehouses and a breakwater" loading="lazy" style="width:100%;max-height:none;" /></a>
 <figcaption>Eastgate, the new deep-water port, at high water.</figcaption></figure>
 
+<p>Two freighters take turns at the quay. Each comes up over the horizon, runs in, stops, is swung through a right angle by the tug and is laid alongside, then goes back out by a separate lane. Their voyages are timetables rather than agents. Position is a function of the clock alone, with the two ships set half a cycle apart, so we could check the whole 15-minute round in advance and confirm that they never come within 60 metres of each other. The curvature of the Earth is borrowed too: beyond a certain distance each hull is lowered by an amount that grows with the square of the distance, so the hull goes first and the funnel last.</p>
+
 <figure class="wp-block-image size-large" style="margin:28px 0;"><a href="/assets/uploads/2026/12/city-clock-v2-lido.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-lido.jpg" alt="A white and turquoise Art Deco lido beside the beach" loading="lazy" style="width:100%;max-height:none;" /></a>
 <figcaption>The Seaside Lido, 1936.</figcaption></figure>
 
@@ -290,7 +308,7 @@ hero: "/assets/uploads/2026/12/city-clock-v2-hero.jpg"
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
     <a href="/assets/uploads/2026/12/city-clock-v2-library.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-library.jpg" alt="A red brick Carnegie library with a stone portico and a red bus outside" loading="lazy" style="width:100%;max-height:none;display:block;" /></a>
     <a href="/assets/uploads/2026/12/city-clock-v2-observatory.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-observatory.jpg" alt="A stone observatory with a green copper dome on a hilltop" loading="lazy" style="width:100%;max-height:none;display:block;" /></a>
-    <a href="/assets/uploads/2026/12/city-clock-v2-shed.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-shed.jpg" alt="A steam engine on a turntable outside a brick engine shed" loading="lazy" style="width:100%;max-height:none;display:block;" /></a>
+    <a href="/assets/uploads/2026/12/city-clock-v2-shed.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-shed.jpg" alt="A green tank engine being turned on a turntable outside a brick engine shed, with sheep and a village beyond" loading="lazy" style="width:100%;max-height:none;display:block;" /></a>
     <a href="/assets/uploads/2026/12/city-clock-v2-martello.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-martello.jpg" alt="A round brick Martello tower on the beach" loading="lazy" style="width:100%;max-height:none;display:block;" /></a>
   </div>
   <figcaption>The Carnegie library, the hilltop observatory, whose dome opens on clear nights, the steam shed and its turntable, and a Martello tower.</figcaption>
