@@ -21,6 +21,9 @@ hero: "/assets/uploads/2026/12/city-clock-v2-hero.jpg"
 <figure class="wp-block-image size-large" style="margin:28px 0;"><a href="/assets/uploads/2026/12/city-clock-v2-front-viaduct.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-front-viaduct.jpg" alt="A blue steam train crossing a red brick viaduct above a wooded valley and a stream" loading="lazy" style="width:100%;max-height:none;" /></a>
 <figcaption>The Withy Vale viaduct, coming in 2.2.</figcaption></figure>
 
+<figure class="wp-block-image size-large" style="margin:28px 0;"><a href="/assets/uploads/2026/12/city-clock-v2-front-bridge.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-front-bridge.jpg" alt="A narrowboat passing between the raised leaves of a green lifting bridge, with a car waiting at a red and white barrier" loading="lazy" style="width:100%;max-height:none;" /></a>
+<figcaption>Traffic waits while Rosie goes through at Coopers Lane, coming in 2.2.</figcaption></figure>
+
 <figure style="margin:28px 0;">
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
     <a href="/assets/uploads/2026/12/city-clock-v2-front-rain.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-front-rain.jpg" alt="Market Square on a wet night, with the crowd holding lanterns to spell the time and lit fountains between them" loading="lazy" style="width:100%;max-height:none;display:block;" /></a>
@@ -28,7 +31,7 @@ hero: "/assets/uploads/2026/12/city-clock-v2-hero.jpg"
     <a href="/assets/uploads/2026/12/city-clock-v2-front-pier.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-front-pier.jpg" alt="The pier at dusk with its lamps reflected in the sea and a row of coloured beach huts" loading="lazy" style="width:100%;max-height:none;display:block;" /></a>
     <a href="/assets/uploads/2026/12/city-clock-v2-front-port.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-front-port.jpg" alt="A cargo ship being swung by a tug in the port at sunset, beside a crane on the quay" loading="lazy" style="width:100%;max-height:none;display:block;" /></a>
   </div>
-  <figcaption>Rain, with the hour spelled out in lanterns. Snow in the square. The pier at dusk. A freighter being swung on to the quay at Eastgate, coming in 2.2.</figcaption>
+  <figcaption>Rain, with the hour spelled out in lanterns. Snow in the square. The pier at dusk. A cargo ship and her tug at Eastgate, coming in 2.2.</figcaption>
 </figure>
 
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.5em 0;">
@@ -244,6 +247,8 @@ hero: "/assets/uploads/2026/12/city-clock-v2-hero.jpg"
 
 <p>The canal used to stop at the edge of the map. It now runs on through working locks to a colliery, a brickworks, a boatyard and the river. Coal leaves the pit by rail and by water, lorries carry it into town, and boats load bricks at the wharf.</p>
 
+<p>In the town, six streets cross the water on bridges too low for a boat, so each one now lifts. A boat asks for its bridge about eleven metres out. The lights flash, the barriers come down, and the leaves stay down until the last car and the last pedestrian are clear. To a boat, a closed bridge is a distance like any other, so the braking rule from earlier serves here as well. In a simulated 22 minutes the bridges opened 70 times, no boat was held up for more than eight seconds, and the longest any car waited was 81 seconds.</p>
+
 <figure class="wp-block-image size-large" style="margin:28px 0;"><a href="/assets/uploads/2026/12/city-clock-v2-colliery.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-colliery.jpg" alt="A colliery with winding gear, engine house, chimney, screens and spoil tip beside a canal" loading="lazy" style="width:100%;max-height:none;" /></a>
 <figcaption>Long Drove Colliery, with the town on the horizon.</figcaption></figure>
 
@@ -281,10 +286,10 @@ hero: "/assets/uploads/2026/12/city-clock-v2-hero.jpg"
 
 <h3>A Working Port and a Day at the Lido</h3>
 
-<figure class="wp-block-image size-large" style="margin:28px 0;"><a href="/assets/uploads/2026/12/city-clock-v2-port.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-port.jpg" alt="A cargo ship alongside a quay with a crane, warehouses and a breakwater" loading="lazy" style="width:100%;max-height:none;" /></a>
-<figcaption>Eastgate, the new deep-water port, at high water.</figcaption></figure>
+<figure class="wp-block-image size-large" style="margin:28px 0;"><a href="/assets/uploads/2026/12/city-clock-v2-port.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-port.jpg" alt="A red coastal tanker moored alongside a quay with a crane, a warehouse and a customs house" loading="lazy" style="width:100%;max-height:none;" /></a>
+<figcaption>Eastgate, the new deep-water port, with the tanker Fenland Star alongside.</figcaption></figure>
 
-<p>Two freighters take turns at the quay. Each comes up over the horizon, runs in, stops, is swung through a right angle by the tug and is laid alongside, then goes back out by a separate lane. Their voyages are timetables rather than agents. Position is a function of the clock alone, with the two ships set half a cycle apart, so we could check the whole 15-minute round in advance and confirm that they never come within 60 metres of each other. The curvature of the Earth is borrowed too: beyond a certain distance each hull is lowered by an amount that grows with the square of the distance, so the hull goes first and the funnel last.</p>
+<p>A cargo ship and a small coastal tanker take turns at the quay. Each comes up over the horizon, runs in, stops, is swung through a right angle by the tug and is laid alongside, then goes back out by a separate lane. Their voyages are timetables rather than agents. Position is a function of the clock alone, with the two ships set half a cycle apart, so we could check the whole 15-minute round in advance and confirm that they never come within 60 metres of each other. The curvature of the Earth is borrowed too: beyond a certain distance each hull is lowered by an amount that grows with the square of the distance, so the hull goes first and the funnel last.</p>
 
 <figure class="wp-block-image size-large" style="margin:28px 0;"><a href="/assets/uploads/2026/12/city-clock-v2-lido.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-lido.jpg" alt="A white and turquoise Art Deco lido beside the beach" loading="lazy" style="width:100%;max-height:none;" /></a>
 <figcaption>The Seaside Lido, 1936.</figcaption></figure>
@@ -304,6 +309,9 @@ hero: "/assets/uploads/2026/12/city-clock-v2-hero.jpg"
 
 <h3>And a Few Landmarks</h3>
 
+<figure class="wp-block-image size-large" style="margin:28px 0;"><a href="/assets/uploads/2026/12/city-clock-v2-waterworks.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-waterworks.jpg" alt="An octagonal red brick water tower with a black iron tank, beside a pump house with a smoking chimney" loading="lazy" style="width:100%;max-height:none;" /></a>
+<figcaption>The City Waterworks, 1889. The beam engine turns behind the tall windows, and its chimney follows the same wind as all the others.</figcaption></figure>
+
 <figure style="margin:28px 0;">
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
     <a href="/assets/uploads/2026/12/city-clock-v2-library.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-library.jpg" alt="A red brick Carnegie library with a stone portico and a red bus outside" loading="lazy" style="width:100%;max-height:none;display:block;" /></a>
@@ -321,7 +329,7 @@ hero: "/assets/uploads/2026/12/city-clock-v2-hero.jpg"
 <figure style="margin:28px 0;">
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
     <a style="grid-column:1/-1;" href="/assets/uploads/2026/12/city-clock-v2-store-22-02.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-store-22-02.jpg" alt="Country beyond the city: steam trains cross the viaduct at Withy Vale" loading="lazy" style="width:100%;max-height:none;display:block;" /></a>
-    <a href="/assets/uploads/2026/12/city-clock-v2-store-22-04.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-store-22-04.jpg" alt="Ships in from the sea: a deep-water port, with a crane to work the cargo" loading="lazy" style="width:100%;max-height:none;display:block;" /></a>
+    <a href="/assets/uploads/2026/12/city-clock-v2-store-22-04.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-store-22-04.jpg" alt="Ships in from the sea: over the horizon, round the breakwater and alongside" loading="lazy" style="width:100%;max-height:none;display:block;" /></a>
     <a href="/assets/uploads/2026/12/city-clock-v2-store-22-06.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-store-22-06.jpg" alt="A pit village up the line: coal leaves by rail and by canal" loading="lazy" style="width:100%;max-height:none;display:block;" /></a>
     <a href="/assets/uploads/2026/12/city-clock-v2-store-22-07.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-store-22-07.jpg" alt="Life on the water: houseboats, woodsmoke and a fire on the bank" loading="lazy" style="width:100%;max-height:none;display:block;" /></a>
     <a href="/assets/uploads/2026/12/city-clock-v2-store-22-08.jpg"><img src="/assets/uploads/2026/12/city-clock-v2-store-22-08.jpg" alt="A day at the lido: swimming, bowls and crazy golf along the front" loading="lazy" style="width:100%;max-height:none;display:block;" /></a>
